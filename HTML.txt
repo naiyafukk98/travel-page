@@ -1,0 +1,464 @@
+<HTML>
+<HEAD>
+<TITLE>Travel Webpage</TITLE>
+</HEAD>
+<BODY BGCOLOR=LIGHTGREEN>
+<CENTER>
+<H1 style="color: BLUE;">Sikkim & Darjeeling</H1>
+</CENTER>
+<H4><U>Place Details </U>)</H4>
+<FONT COLOR=BROWN SIZE=4>
+<P><B><I>Sikkim and Darjeeling, in India's northeastern Himalayas, offer stunning scenery, rich culture, and adventure, known for tea, monasteries, and views of Kanchenjunga, with Sikkim being a diverse state and Darjeeling a charming hill station known for its tea gardens and colonial history, both providing unique Himalayan experiences with Tibetan-influenced culture and unique biodiversity.
+</I></B></P>
+</FONT>
+<H4><U>key Tourist Places </U>:)</H4>
+<FONT COLOR=RED SIZE=4>
+<OL>
+
+<TD>NIGHT</TD>
+<TD>Days</TD>
+<TD>Sightseeing</TD=
+<TD>Package Price</TD></TR>
+<TR><TD>10-15</TD>
+<TD>April-June/Sept</TD>
+<TD>3-4</TD>
+<TD>4-5</TD>
+<TD>Local spots in Shimla, Kullu, Manali, Solang Valley, Rohtang Pass (seasonal)</T
+<TD>15,000-28,000+</TD></TR>
+<TR><TD>10-16</TD>
+<TD>April-June/Sept</TD>
+<TD>4-5</TD>
+<TD>The Ridge, Mall Road, Jakhoo Temple, Kufri, Rafting, river views, local markets, Hadimba Temple, Vashisht Village, Solang Valley (adventure sports), Rohtang Pass (snow activities, seasonal).</TD>
+<TD>30,000-50,000+</TD></TR>
+</TABLE>
+<IMG SRC="10.JPEG" HEIGHT="200" WIDTH="400">
+
+<input type="textbox" name=txtchein>
+</td>
+</tr>
+<br>
+<tr>
+<td><font color=blue face=arial>
+<b>Check Out</b>
+</td>
+<td>
+<input type="textbox" name=txtcheout>
+</td>
+</tr>
+<br>
+<tr>
+<td><font color=blue face=arial>
+<b>Adultos</b>
+</td>
+<td>
+<input type="textbox" name=txtadu>
+</td>
+</tr>
+
+<HTML>
+<HEAD>
+<TITLE>WEBPAGE</TITLE>
+</head>
+<BODY BGCOLOR=YELLOW>
+<FONT COLOR=BLUE>WELCOM TO TICKET BOOKING COUNTER</FONT>
+<BR>
+<HR>
+What would you like to travel with? <BR>
+<INPUT TYPE="CHECKBOX" NAME="CHECK1" VALUE=1>Rail
+<INPUT TYPE="CHECKBOX" NAME="CHECK2" VALUE=2>Air
+<INPUT TYPE="CHECKBOX" NAME="CHECK3" VALUE=2>Bus
+<BR>
+<HR>
+<A HREF="TOUR.html">submit</A>
+</BODY>
+</HTML
+
+height: 10px;
+}
+</style>
+</head>
+<body>
+<MARQUEE>Welcome to our Tour & Travel Agency webpage</MARQUEE> <h1>This is our Tour & Travel Agency</h1>
+<p>Hello World !</p>
+<p>Travel By M. Travalia !!</p>
+<p>~ Thank you for watching our webpage ~</p>
+<IMG SRC="5.JFIF" HEIGHT="200" WIDTH="400">
+<UL type="square">
+<LI><A HREF="M. TRAVALIA.HTML">M. TRAVALIA</A></LI>
+<LI>HOTEL</LI>
+<LI>TICKET</LI>
+<LI>TOUR</LI>
+</UL>
+</body>
+</html>
+
+<HTML>
+<TITLE>Navigation from page to page</TITLE>
+</HEAD>
+<BODY BGCOLOR=PINK>
+<FONT SIZE=6 COLOR=SEAGREEN FACE=Castellar>
+<CENTER>Hotel Reservation</CENTER>
+</FONT>
+<IMG SRC="27.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="28.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="29.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="30.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="31.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="32.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="33.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="34.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="35.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="36.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="37.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="38.JPEG" HEIGHT="200" WIDTH="300">
+<form action-"p2.html" method-POST>
+
+<html>
+<head>
+<title> first page</title>
+</head>
+<body bgcolor="skyblue">
+<FONT COLOR=SEAGREEN FACE=Castellar>
+<center><h1>M. Travalia</h1></center>
+</FONT>
+<h4>Welcome to M. Travalia Profile!</h4>
+Your gateway to exceptional vacations experience world-class destinations, unforgettable M. Travalia invites you to step into a world of luxury travel experiences. Whether you...
+<HR>
+<A HREF="HOTEL.html">More Information</A>
+</body>
+</html>
+
+</HEAD>
+<BODY BGCOLOR=GREEN>
+<CENTER>
+<H1 style="color: BLUE;">Kashmir leh ladakh</H1>
+</CENTER>
+<H4><U>Place Details </U>:)</H4>
+<FONT COLOR=YELLOW SIZE=4>
+<P><B><I>Kashmir and Ladakh are stunning Himalayan regions known for dramatic landscapes, rich culture, and adventure, with Kashmir offering diverse scenery like Dal Lake and lush valleys, while Ladakh is famed for stark, high-altitude beauty, Buddhist monasteries, and high mountain passes like Khardung La, often called "Little Tibet" for its Tibetan Buddhist influence. Together, they form a premier destination for mountain lovers, trekkers, and cultural explorers in Northern India, though they are distinct areas, with Ladakh now a separate Union Territory.
+</I></B></P>
+</FONT>
+<H4><U>key Tourist Places </U>:)</H4>
+<FONT COLOR=YELLOW SIZE=4>
+<OL>
+<LI>Srinagar</LI>
+
+<TD>Sightseeing</TD>
+<TD>Package Price</TD></TR>
+<TR><TD>17-24</TD>
+<TD>March to May</TD>
+<TD>4-6</TD>
+<TD>5-7</TD>
+<TD>Darjeeling + Gangtok/Pelling</TD>
+<TD>20,000-30,000+</TD></TR>
+<TR><TD>18-26</TD>
+<TD>September to November</TD>
+<TD>4-7</TD>
+<TD>5-8</TD>
+<TD>Darjeeling+Gangtok(sikkim)+North Sikkim (Permit required)+West Sikkim</TD>
+<TD>30,000-50,000+</TD></TR>
+</TABLE>
+<IMG SRC="1.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="2.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="3.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="4.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="6.JPEG" HEIGHT="200" WIDTH="300">
+
+<TR><TD>5-8</TD>
+<TD>October to May</TD>
+<TD>3</TD>
+<TD>4</TD>
+<TD>often covering basic stays, some meals, and island hopping.</TD>
+<TD>20,000-35,000+ Per Person</TD></TR>
+<TR><TD>20-23</TD>
+<TD>October to May</TD>
+<TD>4</TD>
+<TD>5</TD>
+<TD> often covering basic stays, some meals, and island hopping, including more
+activities and better accommodation.</TD>
+<TD>30,000-50,000+ Per Person</TD></TR>
+</TABLE>
+<IMG SRC="16.JPEG" HEIGHT="300" WIDTH="400">
+<IMG SRC="17.JPEG" HEIGHT="300" WIDTH="400">
+<IMG SRC="18.JPEG" HEIGHT="300" WIDTH="400">
+<IMG SRC="19.JPEG" HEIGHT="300" WIDTH="400">
+<IMG SRC="20.JPEG" HEIGHT="300" WIDTH="400">
+</BODY>
+</HTML>
+
+<FONT COLOR=RED SIZE=4>
+<OL>
+<LI>The Mall Road & Ridge in Shimla</LI>
+<LI>Jakhu Temple</LI>
+<LI>Kalka-Shimla</LI>
+<LI>Beas River</LI>
+<LI>Kullu Valley</LI>
+<LI>Manikaran Sahib</LI>
+<LI>Kasol & Malana</LI>
+<Li>Hadimba Devi Temple</Li>
+<LI>Solang Valley</LI>
+<LI>Jogini Falls</LI>
+<OL>
+</FONT>
+<H4><U>Tour Details </U>:)</H4>
+<TABLE BORDER=1>
+<TR><TD>Date</TD>
+<TD>Months</TD>
+<TD>Nights</TD>
+<TD>Days</TD>
+
+<OL>
+<LI>Agatti</LI>
+<LI>Bangaram</LI>
+<LI>Kavaratti</LI>
+<LI>Kadmat (Chetlat)</LI>
+<LI>Minicoy</LI>
+<LI>Kalpeni</LI>
+<LI>Andrott</LI>
+<LI>Thinnakara</LI>
+<OL>
+</FONT>
+<H4><U>Tour Details </U>:)</H4>
+<TABLE BORDER=1>
+<TR><TD>Date</TD>
+<TD>Months</TD>
+<TD>Nights</TD>
+<TD>Days</TD>
+<TD>Sightseeing</TD>
+<TD>Package Price</TD></TR>
+<TR><TD>5-8</TD>
+
+<HTML>
+<HEAD>
+<TITLE>WEBPAGE</TITLE>
+<STYLE type="text/css">
+.apple{
+color: white;
+background-color: orange;
+padding: 10px;
+border: 5px dashed yellow,
+}
+</STYLE>
+</HEAD>
+<BODY BGCOLOR=SEAGREEN>
+<CENTER>
+<H1 CLASS="apple">Tour Packages</H1>
+</CENTER>
+<UL type="square">
+<LI><A HREF="KASHMIR.HTML">Kashmir Leh Ladakh</A></LI>
+<LI><A HREF="LAKSHADWEEP.HTML">Lakshadweep</A></LI>
+<LI><A HREF="SHIMLA HTML">Shimla Kullu Manali</A></LI>
+
+
+<HTML>
+<HEAD>
+<TITLE>Travel Webpage</TITLE>
+</HEAD>
+<BODY BGCOLOR=GREY>
+<CENTER>
+<H1 style="color: BLUE;">Shimla Kullu Manali</H1>
+</CENTER>
+<H4><U>Place Details </U>:)</H4>
+<FONT COLOR=RED SIZE=4>
+<P><B><I>Shimla, Kullu, and Manali are Himachal Pradesh's premier hill stations, offering a blend of colonial charm (Shimla), lush valleys and river rafting (Kullu), and snow-capped peaks with adventure sports (Manali), serving as a popular circuit for honeymooners, families, and adventure seekers for stunning Himalayan scenery, cultural immersion, and activities like paragliding, trekking, and exploring ancient temples like Hadimba Devi and Jakhoo Temple.</I></B></P>
+</FONT>
+<H4><U>key Tourist Places </U>:)</H4>
+<FONT COLOR=RED SIZE=4>
+<OL>
+
+<TABLE BORDER=1>
+<TR><TD>Date</TD>
+<TD>Months</TD>
+<TD>Nights</TD>
+<TD>Days</TD>
+<TD>Sightseeing</TD>
+<TD>Package Price</TD></TR>
+<TR><TD>1-7</TD>
+<TD>March to May</TD>
+<TD>4-6</TD>
+<TD>5-7</TD>
+<TD>Focuses on local transport (shared taxis/buses), budget guesthouses/camps, local food. <BR>Srinagar(Dal Lake, Tulip Garden),Gulmarg (Sking, Gondola)</TD>
+<TD>15,000-25,000+ Per Person</TD></TR>
+<TR><TD>2-12</TD>
+<TD>March to May</TD>
+<TD>6-9</TD>
+<TD>7-10</TD>
+<TD>Comfortable hotels, private cabs, more varied food, includes major circuits. <BR:
+<TD>25,000-85,000+ Per Person</TD></TR>
+
+<HTML>
+<HEAD>
+<TITLE>Travel Webpage</TITLE>
+</HEAD>
+<BODY BGCOLOR=ORANGE>
+<CENTER>
+<H1 style="color: BLUE;">Lakshadweep</H1>
+</CENTER>
+<H4><U>Place Details </U>:)</H4>
+<FONT COLOR=WHITE SIZE=4>
+<P><B><I>Lakshadweep is India's smallest Union Territory, an archipelago of 36 islands in the Arabian Sea known for pristine coral reefs, turquoise lagoons, and rich marine life, making it a prime eco-tourism spot for water sports like diving and snorkeling, with Kavaratti as its capital, and an economy based on coconuts, fishing, and tourism.</I></B></P>
+</FONT>
+<H4><U>key Tourist Places</U>:)</H4>
+<FONT COLOR=WHITE SIZE=4>
+<OL>
+<LI>Agatti</LI>
+
+<TR><TD>18-26</TD>
+<TD>September to November</TD>
+<TD>4-7</TD>
+<TD>5-8</TD>
+<TD>Darjeeling+Gangtok(sikkim)+North Sikkim (Permit required)+West Sikkim</TD>
+<TD>30,000-50,000+</TD></TR>
+</TABLE>
+<IMG SRC="1.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="2.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="3.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="4.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="6.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="7.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="8.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="9.JPEG" HEIGHT="200" WIDTH="300">
+</BODY>
+</HTML>
+
+<OL>
+<LI>Srinagar</LI>
+<LI>Gulmarg</LI>
+<LI>Pangong Tso</LI>
+<LI>Monasteries</LI>
+<LI>Leh Town</LI>
+<LI>Scenic Drives</LI>
+<LI>Mystical Spots</LI>
+<LI>Tso Moriri</LI>
+<LI>Pahalgam</LI>
+<LI>Sonamarg</LI>
+</OL>
+</FONT>
+<H4><U>Tour Details </U>:)</H4>
+<TABLE BORDER=1>
+<TR><TD>Date</TD>
+<TD>Months</TD>
+<TD>Nights</TD>
+<TD>Days</TD>
+<TD>Sightseeing</TD>
+
+<FONT COLOR=RED SIZE=4>
+<OL>
+<LI>Darjeeling Himalayan Railway (DHR)</LI>
+<LI>Tiger Hill</LI>
+<LI>Batasia Loop & Ghoom Monastery</LI>
+<LI>Padmaja Naidu Himalayan Zoological Park</L>
+<LI>Gangtok</LI>
+<LI>Tsomgo Lake (Changu Lake)</LI>
+<LI>Gurudongmar Lake</LI>
+<LI>Yumthang Valley (Valley of Flowers)</LI>
+</OL>
+</FONT>
+<H4><U>Tour Details </U>:)</H4>
+<TABLE BORDER=1>
+<TR><TD>Date</TD>
+<TD>Months</TD>
+<TD>Nights</TD>
+<TD>Days</TD>
+<TD>Sightseeing</TD>
+<TD>Package Price</TD></TR>
+
+<IMG SRC="37.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="38.JPEG" HEIGHT="200" WIDTH="300">
+<form action="p2.html" method=POST>
+<table width=300>
+<tr>
+<td><font color=blue face=arial>
+<b>Name</b>
+</td>
+<td>
+<input type="textbox" name=txthotname>
+</td>
+</tr>
+</br>
+</tr>
+<td><font color=blue face=arial>
+<b>Check In</b>
+</td>
+<td>
+<input type="textbox" name=txtchein>
+</td>
+</tr>
+
+<TR><TD>10-16</TD>
+<TD>April-June/Sept</TD>
+<TD>4-5</TD>
+<TD>5-6</TD>
+<TD>The Ridge, Mall Road, Jakhoo Temple, Kufri, Rafting, river views, local markets, Hadimba Temple, Vashisht Village, Solang Valley (adventure sports), Rohtang Pass
+(snow activities, seasonal).</TD>
+<TD>30,000-50,000+</TD></TR>
+</TABLE>
+<IMG SRC="10.JPEG" HEIGHT="200" WIDTH="400">
+<IMG SRC="11.JPEG" HEIGHT="200" WIDTH="400">
+<IMG SRC="12.JPEG" HEIGHT="200" WIDTH="400">
+<IMG SRC="13.JPEG" HEIGHT="200" WIDTH="400">
+<IMG SRC="14.JPEG" HEIGHT="200" WIDTH="400">
+<IMG SRC="15.JPEG" HEIGHT="200" WIDTH="400">
+</BODY>
+</HTML>
+
+<TD>Focuses on local transport (shared taxis/buses), budget guesthouses/##########################################################################################################################################
+<TD>15,000-25,000+ Per Person</TD></TR>
+<TR><TD>2-12</TD>
+<TD>March to May</TD>
+<TD>6-9</TD>
+<TD>7-10</TD>
+<TD>Comfortable hotels, private cabs, more varied food, includes major circus#####################################################################################################################################
+<TD>25,000-85,000+ Per Person</TD></TR>
+</TABLE>
+<IMG SRC="21.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="22.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="23.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="24.JPEG" HEIGHT="200" WIDTH="400">
+<IMG SRC="25.JPEG" HEIGHT="200" WIDTH="300">
+<IMG SRC="26.JPEG" HEIGHT="200" WIDTH="300">
+</BODY>
+</HTML>
+
+<input type="textbox" name-txtadu>
+</td>
+</tr>
+<br>
+<tr>
+<td><font color=blue face=arial>
+<b>Children</b>
+</td>
+<td>
+<input type="textbox" name=txtchil>
+</td>
+</tr>
+</table>
+<br>
+<hr>
+<INPUT TYPE="Reset" NAME="button2" VALUE="Reset">
+<A HREF="TICKET.html">submit</A>
+</hr>
+</font>
+</form>
+</body>
+
+<html>
+<head>
+<title> travel webpage </title>
+<style type="text/css">
+body{
+background-image:linear-gradient(lightgreen, yellow);:
+background-size: cover;
+background-repeat: repeat;
+height: 10px;
+}
+</style>
+</head>
+<body>
+<MARQUEE>Welcome to our Tour & Travel Agency webpage</MARQUEE>
+<h1>This is our Tour & Travel Agency</h1>
+<p>Hello World !</p>
+<p>Travel By M. Travalia !!</p>
+<p>~Thank you for watching our webpage ~</p>
+<IMG SRC="5.JFIF" HEIGHT="200" WIDTH="400">
+<UL type="square">
